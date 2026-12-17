@@ -11,8 +11,7 @@
 <circle cx="1180" cy="220" r="430" fill="url(#glow)"/>
 <path d="M0 410L460 0M250 500L750 0M900 500L1400 0" stroke="#8B5CF6" stroke-opacity=".18" stroke-width="2"/>
 <rect x="76" y="76" width="8" height="348" rx="4" fill="#22D3EE"/>
-<text x="120" y="205" fill="#F4F4F5" font-family="Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="3">DEEPBLACKSTONE</text>
-<text x="120" y="275" fill="#22D3EE" font-family="Arial,sans-serif" font-size="36" font-weight="600" letter-spacing="7">× OBSICRYPT</text>
-<text x="120" y="345" fill="#A1A1AA" font-family="Arial,sans-serif" font-size="23" letter-spacing="2">SOFTWARE DEVELOPMENT  ·  CYBERSECURITY  ·  AI ENGINEERING</text>
-<text x="120" y="397" fill="#8B5CF6" font-family="Arial,sans-serif" font-size="19" letter-spacing="4">SECURE  •  SCALABLE  •  CLEAN CODE</text>
+<text x="120" y="230" fill="#F4F4F5" font-family="Arial,sans-serif" font-size="88" font-weight="700" letter-spacing="5">OBSICRYPT</text>
+<text x="120" y="310" fill="#A1A1AA" font-family="Arial,sans-serif" font-size="25" letter-spacing="2">SOFTWARE DEVELOPMENT  ·  CYBERSECURITY  ·  AI ENGINEERING</text>
+<text x="120" y="375" fill="#8B5CF6" font-family="Arial,sans-serif" font-size="20" letter-spacing="4">SECURE  •  SCALABLE  •  CLEAN CODE</text>
 </svg>
