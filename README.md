@@ -10,7 +10,7 @@
 
 [![Instagram](https://img.shields.io/badge/Instagram-ObsiCrypt-8B5CF6?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/obsi_crypt_dev/)
 [![YouTube](https://img.shields.io/badge/YouTube-ObsiCrypt-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCuH-CMzqtHCL8Zl53nYqgtw)
-[![GitHub](https://img.shields.io/badge/GitHub-Deep--Black--Stone-27272A?style=flat-square&logo=github&logoColor=white)](https://github.com/Deep-Black-Stone)
+[![GitHub](https://img.shields.io/badge/GitHub-ObsiCrypt-27272A?style=flat-square&logo=github&logoColor=white)](https://github.com/ObsiCrypt)
 
 </div>
 
@@ -136,7 +136,7 @@ The experience periods below reflect my hands-on time working with each technolo
 
 ## Featured Projects
 
-### [DBSARE — DeepBlackStone Adaptive Reasoning Engine](https://github.com/Deep-Black-Stone/DBSARE)
+### [DBSARE — DeepBlackStone Adaptive Reasoning Engine](https://github.com/ObsiCrypt/DBSARE)
 
 **Python · AI Systems · Cyber Defense · Linux**
 
@@ -146,7 +146,7 @@ The project aims to move beyond a conventional chatbot or a standalone scanner t
 
 **Current stage:** Foundational architecture and early implementation. Several subsystems remain under development.
 
-### [NetScope](https://github.com/Deep-Black-Stone/NetScope)
+### [NetScope](https://github.com/ObsiCrypt/NetScope)
 
 **Network Security · Python · Linux · Network Visibility**
 
@@ -154,7 +154,7 @@ A modular network visibility and analysis project focused on discovering, observ
 
 **Current stage:** M0 — Documentation and architecture phase. Implementation has not started.
 
-### [MusicHub — Android & Windows Music Application](https://github.com/Deep-Black-Stone/MusicHub)
+### [MusicHub — Android & Windows Music Application](https://github.com/ObsiCrypt/MusicHub)
 
 **Android · Windows Desktop · Music Library · Audio Playback**
 
@@ -162,7 +162,7 @@ MusicHub is a cross-platform music application project covering an existing Andr
 
 **Current stage:** Android edition exists; Windows edition is in the planning and UX design phase. The repository documents both editions and distinguishes verified features from planned capabilities.
 
-[Project Repository](https://github.com/Deep-Black-Stone/MusicHub)
+[Project Repository](https://github.com/ObsiCrypt/MusicHub)
 
 ---
 
@@ -220,7 +220,7 @@ DeepBlackStone represents my personal engineering identity and project work. Obs
 
 ## Connect
 
-- **GitHub:** [Deep-Black-Stone](https://github.com/Deep-Black-Stone)
+- **GitHub:** [ObsiCrypt](https://github.com/ObsiCrypt)
 - **Instagram:** [@obsi_crypt_dev](https://www.instagram.com/obsi_crypt_dev/)
 - **YouTube:** [ObsiCrypt — @obsicrypt](https://www.youtube.com/channel/UCuH-CMzqtHCL8Zl53nYqgtw)
 
