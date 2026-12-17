@@ -46,17 +46,49 @@ My long-term direction is to grow as a cybersecurity engineer, with a strong int
 | Android Development | Mobile application technologies and development concepts |
 | Programming | Python as a core development language; exploring Rust for selected non-DBSARE projects |
 
-## Technologies & Tools
+## Languages & Programming Experience
 
-**Languages and development:** Python · Rust (learning / exploration) · SQL · Bash
+The experience periods below reflect my hands-on time working with each technology.
 
-**Systems and environments:** Linux · Ubuntu · Windows · WSL
+| Language / Technology | Experience |
+|---|---:|
+| Python | 5 years |
+| SQL | 4 years |
+| HTML | 4 years |
+| CSS | 4 years |
+| JavaScript | 4 years |
+| PHP | 4 years |
+| Java | 2 years |
+| Kotlin | 2 years |
+| Node.js | 1 year |
+| TypeScript | 1 year |
+| C | 1 year |
+| Rust | Currently learning and exploring |
 
-**Engineering tools:** Git · GitHub · Docker
+### Scripting
+
+| Scripting Environment | Experience |
+|---|---|
+| Windows Batch | Windows command-line scripting |
+| Shell scripting (SH) | Linux command-line scripting |
+
+## Platforms, Systems & Tools
+
+| Platform / Tool | Experience |
+|---|---:|
+| Windows | 6 years |
+| Linux environments | 5 years |
+| Ubuntu | Included in Linux experience |
+| Kali Linux | Included in Linux experience |
+| Debian | Included in Linux experience |
+| WSL | Included in Linux environment experience |
+| Git | 4 years |
+| GitHub | Since creating my GitHub account |
+| Docker | Used in development environments |
+
+> Experience durations are approximate and describe hands-on familiarity, not a formal certification or a claim of equal proficiency across all technologies.
 
 **Cybersecurity and networking interests:** Network analysis · Traffic inspection · Security testing in authorized environments
-
-> This section reflects technologies used, explored, or currently studied. It is not intended to imply equal proficiency across every item.
 
 ---
 
