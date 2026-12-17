@@ -1,8 +1,8 @@
 <div align="center">
 
-![DeepBlackStone × ObsiCrypt](assets/branding/banner.svg)
+![ObsiCrypt](assets/branding/banner.svg)
 
-# DEEPBLACKSTONE × OBSICRYPT
+# OBSICRYPT
 
 ### Software Development · Cybersecurity · AI Engineering
 
@@ -214,13 +214,19 @@ Follow the YouTube channel:
 
 **[ObsiCrypt — @obsicrypt](https://www.youtube.com/channel/UCuH-CMzqtHCL8Zl53nYqgtw)**
 
-DeepBlackStone represents my personal engineering identity and project work. ObsiCrypt is the public content identity built around the same technical direction.
+ObsiCrypt is my product and public technology identity across software engineering, cybersecurity, and AI projects.
 
 ---
 
+## Project Repositories
+
+- [DBSARE](https://github.com/ObsiCrypt/DBSARE) — AI-assisted cyber defense system.
+- [NetScope](https://github.com/ObsiCrypt/NetScope) — network visibility and analysis platform.
+- [MusicHub](https://github.com/ObsiCrypt/MusicHub) — Android and Windows music application.
+
 ## Connect
 
-- **GitHub:** [ObsiCrypt](https://github.com/ObsiCrypt)
+- **GitHub Username:** [@ObsiCrypt](https://github.com/ObsiCrypt)
 - **Instagram:** [@obsi_crypt_dev](https://www.instagram.com/obsi_crypt_dev/)
 - **YouTube:** [ObsiCrypt — @obsicrypt](https://www.youtube.com/channel/UCuH-CMzqtHCL8Zl53nYqgtw)
 
