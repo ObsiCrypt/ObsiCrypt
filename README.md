@@ -1,5 +1,7 @@
 <div align="center">
 
+![DeepBlackStone × ObsiCrypt](assets/branding/banner.svg)
+
 # DEEPBLACKSTONE × OBSICRYPT
 
 ### Software Development · Cybersecurity · AI Engineering
