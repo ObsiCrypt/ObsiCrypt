@@ -33,7 +33,60 @@ My long-term direction is to grow as a cybersecurity engineer, with a strong int
 
 ---
 
-## Engineering Focus
+## Academic Background
+
+### Secondary Education
+
+- **2nd and 3rd year of secondary school:** Information Technology (Informatique).
+
+### Baccalauréat Informatique — Tunisia (2025)
+
+- **Overall result:** 10.39 / 20
+- **Algorithmique et Programmation:** 18 / 20
+- **Sciences et Technologies de l'Informatique (STI):** 14 / 20
+
+### University Studies — ISMAI
+
+**Licence en Ingénierie des Systèmes Informatiques**
+
+- Currently enrolled in the first-year university cycle and repeating the first year.
+- Planned branch: **Réseaux et Sécurité Informatique**.
+
+### Future Academic Goals
+
+- Complete the Licence en Ingénierie des Systèmes Informatiques.
+- Pursue a Master's degree in **Cybersecurity**, with a specific focus on **Penetration Testing / Offensive Security**.
+- Continue exploring the intersection of AI and cybersecurity through advanced study and research.
+
+---
+
+## Technical Domains & Experience
+
+The durations below describe my hands-on experience in each field; they do not imply formal certification or identical proficiency across all subdomains.
+
+| Domain | Experience |
+|---|---:|
+| Web Development | 3 years |
+| Windows Applications Development | 3 years |
+| Android Applications Development | 3 years |
+| Linux Applications Development | 3 years |
+| Cybersecurity | 3 years |
+| Technical Tools Development | 2 years |
+| Artificial Intelligence (AI) | 2 years |
+
+### Engineering Focus
+
+| Domain | Focus |
+|---|---|
+| Cybersecurity | Security engineering, defensive security, ethical hacking foundations, authorized security assessment |
+| Network Security | Network visibility, traffic analysis, network behavior, evidence collection |
+| Software Development | Application architecture, modular design, APIs, automation, testing, documentation |
+| AI Engineering | LLM integration, reasoning systems, memory architecture, AI for cyber defense |
+| Linux & Systems | Linux-native development, operating-system concepts, system-level tooling |
+| Windows Development | Desktop application design and engineering |
+| Android Development | Mobile application technologies and development concepts |
+| Programming | Python as a core development language; exploring Rust for selected non-DBSARE projects |
+
 
 | Domain | Focus |
 |---|---|
