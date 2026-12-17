@@ -154,13 +154,15 @@ A modular network visibility and analysis project focused on discovering, observ
 
 **Current stage:** M0 — Documentation and architecture phase. Implementation has not started.
 
-### MusicHub — Windows Music Application
+### [MusicHub — Android & Windows Music Application](https://github.com/Deep-Black-Stone/MusicHub)
 
-**Windows Desktop · Application Architecture · UX Design**
+**Android · Windows Desktop · Music Library · Audio Playback**
 
-A planned Windows music application focused on local music library management, online playback, downloads, playlists, metadata management, and background media controls.
+MusicHub is a cross-platform music application project covering an existing Android edition and a planned Windows desktop edition. The Android application is documented as the mobile edition, while the Windows version is being designed around local music-library management, online playback, downloads, playlists, metadata editing, and background media controls.
 
-**Current stage:** Concept and product design. Not yet presented as an implemented application.
+**Current stage:** Android edition exists; Windows edition is in the planning and UX design phase. The repository documents both editions and distinguishes verified features from planned capabilities.
+
+[Project Repository](https://github.com/Deep-Black-Stone/MusicHub)
 
 ---
 
