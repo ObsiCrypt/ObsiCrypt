@@ -87,18 +87,6 @@ The durations below describe my hands-on experience in each field; they do not i
 | Android Development | Mobile application technologies and development concepts |
 | Programming | Python as a core development language; exploring Rust for selected non-DBSARE projects |
 
-
-| Domain | Focus |
-|---|---|
-| Cybersecurity | Security engineering, defensive security, ethical hacking foundations, authorized security assessment |
-| Network Security | Network visibility, traffic analysis, network behavior, evidence collection |
-| Software Development | Application architecture, modular design, APIs, automation, testing, documentation |
-| AI Engineering | LLM integration, reasoning systems, memory architecture, AI for cyber defense |
-| Linux & Systems | Linux-native development, operating-system concepts, system-level tooling |
-| Windows Development | Desktop application design and engineering |
-| Android Development | Mobile application technologies and development concepts |
-| Programming | Python as a core development language; exploring Rust for selected non-DBSARE projects |
-
 ## Languages & Programming Experience
 
 The experience periods below reflect my hands-on time working with each technology.
