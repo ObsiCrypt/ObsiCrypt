@@ -9,6 +9,7 @@
 **Secure • Scalable • Clean Code**
 
 [![Instagram](https://img.shields.io/badge/Instagram-ObsiCrypt-8B5CF6?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/obsi_crypt_dev/)
+[![YouTube](https://img.shields.io/badge/YouTube-ObsiCrypt-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCuH-CMzqtHCL8Zl53nYqgtw)
 [![GitHub](https://img.shields.io/badge/GitHub-Deep--Black--Stone-27272A?style=flat-square&logo=github&logoColor=white)](https://github.com/Deep-Black-Stone)
 
 </div>
@@ -207,6 +208,10 @@ Follow the brand on Instagram:
 
 **[@obsi_crypt_dev](https://www.instagram.com/obsi_crypt_dev/)**
 
+Follow the YouTube channel:
+
+**[ObsiCrypt — @obsicrypt](https://www.youtube.com/channel/UCuH-CMzqtHCL8Zl53nYqgtw)**
+
 DeepBlackStone represents my personal engineering identity and project work. ObsiCrypt is the public content identity built around the same technical direction.
 
 ---
@@ -215,6 +220,7 @@ DeepBlackStone represents my personal engineering identity and project work. Obs
 
 - **GitHub:** [Deep-Black-Stone](https://github.com/Deep-Black-Stone)
 - **Instagram:** [@obsi_crypt_dev](https://www.instagram.com/obsi_crypt_dev/)
+- **YouTube:** [ObsiCrypt — @obsicrypt](https://www.youtube.com/channel/UCuH-CMzqtHCL8Zl53nYqgtw)
 
 <div align="center">
 
