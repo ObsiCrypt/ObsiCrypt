@@ -154,15 +154,15 @@ A modular network visibility and analysis project focused on discovering, observ
 
 **Current stage:** M0 — Documentation and architecture phase. Implementation has not started.
 
-### [MusicHub — Android & Windows Music Application](https://github.com/ObsiCrypt/MusicHub)
+### [ObsiCryptMusics — Android & Windows Music Application](https://github.com/ObsiCrypt/ObsiCryptMusics)
 
 **Android · Windows Desktop · Music Library · Audio Playback**
 
-MusicHub is a cross-platform music application project covering an existing Android edition and a planned Windows desktop edition. The Android application is documented as the mobile edition, while the Windows version is being designed around local music-library management, online playback, downloads, playlists, metadata editing, and background media controls.
+ObsiCryptMusics is a cross-platform music application project covering an existing Android edition and a planned Windows desktop edition. The Android application is documented as the mobile edition, while the Windows version is being designed around local music-library management, online playback, downloads, playlists, metadata editing, and background media controls.
 
 **Current stage:** Android edition exists; Windows edition is in the planning and UX design phase. The repository documents both editions and distinguishes verified features from planned capabilities.
 
-[Project Repository](https://github.com/ObsiCrypt/MusicHub)
+[Project Repository](https://github.com/ObsiCrypt/ObsiCryptMusics)
 
 ---
 
@@ -222,7 +222,7 @@ ObsiCrypt is my product and public technology identity across software engineeri
 
 - [DBSARE](https://github.com/ObsiCrypt/DBSARE) — AI-assisted cyber defense system.
 - [NetScope](https://github.com/ObsiCrypt/NetScope) — network visibility and analysis platform.
-- [MusicHub](https://github.com/ObsiCrypt/MusicHub) — Android and Windows music application.
+- [ObsiCryptMusics](https://github.com/ObsiCrypt/ObsiCryptMusics) — Android and Windows music application.
 
 ## Connect
 
